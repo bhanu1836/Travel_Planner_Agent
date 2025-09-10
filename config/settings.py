@@ -1,0 +1,21 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+OPEN_ROUTER_API_KEY = os.getenv('OPEN_ROUTER_API_KEY')
+MAX_TURN = 7
+MAX_TURN_10 = 10
+TERMINATION_WORD = 'stop'
+
+# API Keys for external tools
+SERPAPI_KEY = os.getenv("SERPAPI_KEY")
+OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY") 
+GOOGLE_PLACES_API_KEY = os.getenv("GOOGLE_PLACES_API_KEY")
+AMADEUS_CLIENT_ID = os.getenv("AMADEUS_CLIENT_ID")
+AMADEUS_CLIENT_SECRET = os.getenv("AMADEUS_CLIENT_SECRET")
+ 
+# Tool configuration
+WEATHER_FORECAST_DAYS = 7
+MAX_SEARCH_RESULTS = 10
+FLIGHT_SEARCH_LIMIT = 5
